@@ -1,0 +1,125 @@
+/* 🌈 THEME VARIABLES */
+:root {
+  --bg-color: #f5f8ff;
+  --card-bg: white;
+  --text-color: #333;
+  --input-bg: #fff;
+  --button-bg: #4facfe;
+  --button-hover: #00c3ff;
+  --done-bg: #b9e0a5;
+  --logout-bg: #ff5e5e;
+  --logout-hover: #e14e4e;
+}
+
+[data-theme="dark"] {
+  --bg-color: #0f172a;
+  --card-bg: #1e293b;
+  --text-color: #f8fafc;
+  --input-bg: #334155;
+  --button-bg: #3b82f6;
+  --button-hover: #2563eb;
+  --done-bg: #15803d;
+  --logout-bg: #ef4444;
+  --logout-hover: #dc2626;
+}
+
+/* 🌎 GLOBAL STYLES */
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--bg-color);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* 🧱 CONTAINERS */
+.auth-container,
+.dashboard {
+  background: var(--card-bg);
+  border-radius: 15px;
+  padding: 2rem;
+  width: 360px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  color: var(--text-color);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* ✏️ INPUTS */
+input,
+textarea {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 80%;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background: var(--input-bg);
+  color: var(--text-color);
+}
+
+/* 🔘 BUTTONS */
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background: var(--button-bg);
+  color: white;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: var(--button-hover);
+}
+
+.logout {
+  margin-top: 20px;
+  background: var(--logout-bg);
+}
+
+.logout:hover {
+  background: var(--logout-hover);
+}
+
+/* ✅ TASK LIST */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: var(--input-bg);
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 5px;
+  color: var(--text-color);
+}
+
+li.done {
+  text-decoration: line-through;
+  background: var(--done-bg);
+  color: white;
+}
+
+/* 🌙 THEME TOGGLE */
+.theme-toggle {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  background: var(--button-bg);
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  transition: background 0.3s ease;
+}
+
+.theme-toggle:hover {
+  background: var(--button-hover);
+}
